@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:43:02-08:00",
+  "updatedAt": "2026-12-13T00:36:51-08:00",
   "source": "Oregon Secretary of State ORESTAR and Oregon Elections Division",
   "races": [
     {
@@ -5540,7 +5540,7 @@
       "race": "House District 1",
       "filerID": 22022,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=22022",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 10115.1,
       "expendituresYTD": 10370.18,
       "balanceDeficit": 409.59,
@@ -5603,7 +5603,7 @@
       "race": "House District 1",
       "filerID": 22133,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=22133",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 103317.76,
       "expendituresYTD": 64829.05,
       "balanceDeficit": 64641.62,
@@ -6040,7 +6040,7 @@
       "race": "House District 3",
       "filerID": 23071,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=23071",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 71828.88,
       "expendituresYTD": 79811.83,
       "balanceDeficit": 5091.6,
@@ -6166,7 +6166,7 @@
       "race": "House District 5",
       "filerID": 17668,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=17668",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 56608.0,
       "expendituresYTD": 54425.24,
       "balanceDeficit": 69407.61,
@@ -6487,7 +6487,7 @@
       "financeDetailsPending": false,
       "dataError": null,
       "contributionDelta10Days": 1000.0,
-      "expenditureDelta10Days": 640.7
+      "expenditureDelta10Days": 340.7
     },
     {
       "districtOrder": 105,
@@ -6539,7 +6539,7 @@
       "race": "House District 6",
       "filerID": 18284,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=18284",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 88957.51,
       "expendituresYTD": 73558.71,
       "balanceDeficit": 89253.17,
@@ -7155,7 +7155,7 @@
       "race": "House District 9",
       "filerID": 24663,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=24663",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 251726.0,
       "expendituresYTD": 239444.36,
       "balanceDeficit": 12141.64,
@@ -7788,7 +7788,7 @@
       "race": "House District 14",
       "filerID": 17469,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=17469",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 538711.82,
       "expendituresYTD": 611155.6,
       "balanceDeficit": 98735.14,
@@ -7873,7 +7873,7 @@
       "race": "House District 15",
       "filerID": 24710,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=24710",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 169784.41,
       "expendituresYTD": 167834.26,
       "balanceDeficit": 1950.15,
@@ -7885,9 +7885,9 @@
           "category": "Cash Contribution",
           "amount": 10.0,
           "filerID": 24710,
-          "transactionType": "C",
           "filedDate": "2026-12-07",
-          "filedAt": "2026-12-07T00:00:00"
+          "filedAt": "2026-12-07T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5960260",
@@ -7896,9 +7896,9 @@
           "category": "Cash Contribution",
           "amount": 25.0,
           "filerID": 24710,
-          "transactionType": "C",
           "filedDate": "2026-12-07",
-          "filedAt": "2026-12-07T00:00:00"
+          "filedAt": "2026-12-07T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5960259",
@@ -7907,9 +7907,9 @@
           "category": "Cash Contribution",
           "amount": 500.0,
           "filerID": 24710,
-          "transactionType": "C",
           "filedDate": "2026-12-07",
-          "filedAt": "2026-12-07T00:00:00"
+          "filedAt": "2026-12-07T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5960257",
@@ -7918,9 +7918,9 @@
           "category": "Cash Contribution",
           "amount": 100.0,
           "filerID": 24710,
-          "transactionType": "C",
           "filedDate": "2026-12-07",
-          "filedAt": "2026-12-07T00:00:00"
+          "filedAt": "2026-12-07T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5960256",
@@ -7929,9 +7929,9 @@
           "category": "Cash Contribution",
           "amount": 50.0,
           "filerID": 24710,
-          "transactionType": "C",
           "filedDate": "2026-12-07",
-          "filedAt": "2026-12-07T00:00:00"
+          "filedAt": "2026-12-07T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5960248",
@@ -7940,9 +7940,9 @@
           "category": "Cash Contribution",
           "amount": 25.0,
           "filerID": 24710,
-          "transactionType": "C",
           "filedDate": "2026-12-07",
-          "filedAt": "2026-12-07T00:00:00"
+          "filedAt": "2026-12-07T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5960241",
@@ -7951,9 +7951,9 @@
           "category": "Cash Contribution",
           "amount": 500.0,
           "filerID": 24710,
-          "transactionType": "C",
           "filedDate": "2026-12-07",
-          "filedAt": "2026-12-07T00:00:00"
+          "filedAt": "2026-12-07T00:00:00",
+          "transactionType": "C"
         }
       ],
       "reportedExpenditures7Days": [
@@ -8043,9 +8043,9 @@
           "category": "Cash Contribution",
           "amount": 10.0,
           "filerID": 24710,
-          "transactionType": "C",
           "filedDate": "2026-12-07",
-          "filedAt": "2026-12-07T00:00:00"
+          "filedAt": "2026-12-07T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5960260",
@@ -8054,9 +8054,9 @@
           "category": "Cash Contribution",
           "amount": 25.0,
           "filerID": 24710,
-          "transactionType": "C",
           "filedDate": "2026-12-07",
-          "filedAt": "2026-12-07T00:00:00"
+          "filedAt": "2026-12-07T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5960259",
@@ -8065,9 +8065,9 @@
           "category": "Cash Contribution",
           "amount": 500.0,
           "filerID": 24710,
-          "transactionType": "C",
           "filedDate": "2026-12-07",
-          "filedAt": "2026-12-07T00:00:00"
+          "filedAt": "2026-12-07T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5960257",
@@ -8076,9 +8076,9 @@
           "category": "Cash Contribution",
           "amount": 100.0,
           "filerID": 24710,
-          "transactionType": "C",
           "filedDate": "2026-12-07",
-          "filedAt": "2026-12-07T00:00:00"
+          "filedAt": "2026-12-07T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5960256",
@@ -8087,9 +8087,9 @@
           "category": "Cash Contribution",
           "amount": 50.0,
           "filerID": 24710,
-          "transactionType": "C",
           "filedDate": "2026-12-07",
-          "filedAt": "2026-12-07T00:00:00"
+          "filedAt": "2026-12-07T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5960248",
@@ -8098,9 +8098,9 @@
           "category": "Cash Contribution",
           "amount": 25.0,
           "filerID": 24710,
-          "transactionType": "C",
           "filedDate": "2026-12-07",
-          "filedAt": "2026-12-07T00:00:00"
+          "filedAt": "2026-12-07T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5960241",
@@ -8109,9 +8109,9 @@
           "category": "Cash Contribution",
           "amount": 500.0,
           "filerID": 24710,
-          "transactionType": "C",
           "filedDate": "2026-12-07",
-          "filedAt": "2026-12-07T00:00:00"
+          "filedAt": "2026-12-07T00:00:00",
+          "transactionType": "C"
         }
       ],
       "recentExpenditures": [
@@ -8442,7 +8442,7 @@
       "race": "House District 17",
       "filerID": 21861,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=21861",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 83154.31,
       "expendituresYTD": 70174.14,
       "balanceDeficit": 12880.17,
@@ -8543,7 +8543,7 @@
       "financeDetailsPending": false,
       "dataError": null,
       "contributionDelta10Days": 100.0,
-      "expenditureDelta10Days": 1411.0
+      "expenditureDelta10Days": 490.0
     },
     {
       "districtOrder": 118,
@@ -8553,7 +8553,7 @@
       "race": "House District 18",
       "filerID": 24808,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=24808",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 51157.11,
       "expendituresYTD": 50614.55,
       "balanceDeficit": -4733.03,
@@ -9253,7 +9253,7 @@
       "race": "House District 19",
       "filerID": 16690,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=16690",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 87626.81,
       "expendituresYTD": 85292.0,
       "balanceDeficit": 23002.54,
@@ -9336,7 +9336,7 @@
       "race": "House District 20",
       "filerID": 16508,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=16508",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 334338.59,
       "expendituresYTD": 323475.61,
       "balanceDeficit": 5498.88,
@@ -9938,7 +9938,7 @@
       "financeDetailsPending": false,
       "dataError": null,
       "contributionDelta10Days": 0.0,
-      "expenditureDelta10Days": 183.54
+      "expenditureDelta10Days": 0.0
     },
     {
       "campaignURL": "https://www.welshfororegon.com/",
@@ -10066,7 +10066,7 @@
       "financeDetailsPending": false,
       "dataError": null,
       "contributionDelta10Days": 0.0,
-      "expenditureDelta10Days": 1823.49
+      "expenditureDelta10Days": 500.0
     },
     {
       "campaignURL": "https://leslyparaoregon.com/",
@@ -10642,7 +10642,7 @@
       "race": "House District 23",
       "filerID": 23683,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=23683",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 0.0,
       "expendituresYTD": 0.0,
       "balanceDeficit": 0.0,
@@ -10727,7 +10727,7 @@
       "race": "House District 24",
       "filerID": 21729,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=21729",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 822591.71,
       "expendituresYTD": 929731.12,
       "balanceDeficit": 19970.23,
@@ -11080,8 +11080,8 @@
       ],
       "financeDetailsPending": false,
       "dataError": null,
-      "contributionDelta10Days": 13100.0,
-      "expenditureDelta10Days": 42542.62
+      "contributionDelta10Days": 100.0,
+      "expenditureDelta10Days": 22487.59
     },
     {
       "districtOrder": 125,
@@ -11091,11 +11091,33 @@
       "race": "House District 25",
       "filerID": 19763,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=19763",
-      "financeSummaryUpdatedAt": "2026-12-10T21:54:41-08:00",
-      "contributionsYTD": 862948.44,
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
+      "contributionsYTD": 870948.44,
       "expendituresYTD": 857901.98,
-      "balanceDeficit": 114593.56,
+      "balanceDeficit": 122593.56,
       "reportedContributions7Days": [
+        {
+          "id": "5965396",
+          "date": "2026-12-11",
+          "name": "Oregon Health Care Association PAC (275)",
+          "category": "Cash Contribution",
+          "amount": 5000.0,
+          "filerID": 19763,
+          "filedDate": "2026-12-12",
+          "filedAt": "2026-12-12T00:00:00",
+          "transactionType": "C"
+        },
+        {
+          "id": "5965394",
+          "date": "2026-12-11",
+          "name": "Association for Consumer Debt Relief",
+          "category": "Cash Contribution",
+          "amount": 3000.0,
+          "filerID": 19763,
+          "filedDate": "2026-12-12",
+          "filedAt": "2026-12-12T00:00:00",
+          "transactionType": "C"
+        },
         {
           "id": "5964367",
           "date": "2026-12-09",
@@ -11277,6 +11299,28 @@
       ],
       "recentContributions": [
         {
+          "id": "5965396",
+          "date": "2026-12-11",
+          "name": "Oregon Health Care Association PAC (275)",
+          "category": "Cash Contribution",
+          "amount": 5000.0,
+          "filerID": 19763,
+          "filedDate": "2026-12-12",
+          "filedAt": "2026-12-12T00:00:00",
+          "transactionType": "C"
+        },
+        {
+          "id": "5965394",
+          "date": "2026-12-11",
+          "name": "Association for Consumer Debt Relief",
+          "category": "Cash Contribution",
+          "amount": 3000.0,
+          "filerID": 19763,
+          "filedDate": "2026-12-12",
+          "filedAt": "2026-12-12T00:00:00",
+          "transactionType": "C"
+        },
+        {
           "id": "5964367",
           "date": "2026-12-09",
           "name": "HDR, Inc. Employee Owners PAC",
@@ -11363,28 +11407,6 @@
           "filedDate": "2026-12-10",
           "filedAt": "2026-12-10T00:00:00",
           "transactionType": "C"
-        },
-        {
-          "id": "5964359",
-          "date": "2026-12-09",
-          "name": "American Council of Engineering Companies - Oregon PAC (4016)",
-          "category": "Cash Contribution",
-          "amount": 1000.0,
-          "filerID": 19763,
-          "filedDate": "2026-12-10",
-          "filedAt": "2026-12-10T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5964358",
-          "date": "2026-12-09",
-          "name": "Sabey Corporation",
-          "category": "Cash Contribution",
-          "amount": 1000.0,
-          "filerID": 19763,
-          "filedDate": "2026-12-10",
-          "filedAt": "2026-12-10T00:00:00",
-          "transactionType": "C"
         }
       ],
       "recentExpenditures": [
@@ -11436,16 +11458,16 @@
           "amount": 35000.0
         },
         {
+          "name": "Oregon Health Care Association PAC (275)",
+          "amount": 21000.0
+        },
+        {
           "name": "FamilyCare",
           "amount": 20000.0
         },
         {
           "name": "Plumbers & Steamfitters PAC (221)",
           "amount": 17292.9
-        },
-        {
-          "name": "Oregon Health Care Association PAC (275)",
-          "amount": 16000.0
         },
         {
           "name": "Oregon Beverage PAC (126)",
@@ -11466,7 +11488,7 @@
       ],
       "financeDetailsPending": false,
       "dataError": null,
-      "contributionDelta10Days": 33500.0,
+      "contributionDelta10Days": 41500.0,
       "expenditureDelta10Days": 15683.7
     },
     {
@@ -11809,7 +11831,7 @@
       "race": "House District 26",
       "filerID": 25090,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=25090",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 0.0,
       "expendituresYTD": 0.0,
       "balanceDeficit": 0.0,
@@ -11903,7 +11925,7 @@
       "race": "House District 27",
       "filerID": 21883,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=21883",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 297623.01,
       "expendituresYTD": 318266.7,
       "balanceDeficit": 1498.14,
@@ -12146,7 +12168,7 @@
       "race": "House District 27",
       "filerID": 24927,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=24927",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 88968.35,
       "expendituresYTD": 88968.35,
       "balanceDeficit": 0.0,
@@ -12474,7 +12496,7 @@
       "race": "House District 28",
       "filerID": 24878,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=24878",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 30525.0,
       "expendituresYTD": 27522.22,
       "balanceDeficit": -25042.22,
@@ -12517,7 +12539,7 @@
       "race": "House District 29",
       "filerID": 16812,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=16812",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 98958.55,
       "expendituresYTD": 134230.68,
       "balanceDeficit": 12753.03,
@@ -12976,7 +12998,7 @@
       "race": "House District 30",
       "filerID": 24869,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=24869",
-      "financeSummaryUpdatedAt": "2026-12-10T00:51:03-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 1335.25,
       "expendituresYTD": 1085.25,
       "balanceDeficit": 0.0,
@@ -16609,7 +16631,7 @@
       "party": "Republican",
       "race": "House District 48",
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=22958",
-      "financeSummaryUpdatedAt": "2026-12-09T09:57:04-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 152683.91,
       "expendituresYTD": 187618.16,
       "balanceDeficit": 3317.61,
@@ -19045,7 +19067,7 @@
       "race": "House District 57",
       "filerID": 3420,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=3420",
-      "financeSummaryUpdatedAt": "2026-12-09T09:57:04-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 178386.45,
       "expendituresYTD": 178195.99,
       "balanceDeficit": 18505.65,
@@ -19098,7 +19120,7 @@
       "financeDetailsPending": false,
       "dataError": null,
       "contributionDelta10Days": 0.0,
-      "expenditureDelta10Days": 1282.41
+      "expenditureDelta10Days": 0.0
     },
     {
       "districtOrder": 158,
@@ -20712,7 +20734,7 @@
       "race": "Senate District 6",
       "filerID": 25226,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=25226",
-      "financeSummaryUpdatedAt": "2026-12-09T09:57:04-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 0.0,
       "expendituresYTD": 0.0,
       "balanceDeficit": 0.0,
@@ -21235,8 +21257,8 @@
       ],
       "financeDetailsPending": false,
       "dataError": null,
-      "contributionDelta10Days": 505.0,
-      "expenditureDelta10Days": 5042.16
+      "contributionDelta10Days": 0.0,
+      "expenditureDelta10Days": 0.0
     },
     {
       "campaignURL": "https://www.electvirginiastapleton.com/",
@@ -21806,7 +21828,7 @@
       "race": "Senate District 15",
       "filerID": 24761,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=24761",
-      "financeSummaryUpdatedAt": "2026-12-09T09:57:04-08:00",
+      "financeSummaryUpdatedAt": "2026-12-13T00:36:51-08:00",
       "contributionsYTD": 454454.19,
       "expendituresYTD": 447372.85,
       "balanceDeficit": -28468.99,
