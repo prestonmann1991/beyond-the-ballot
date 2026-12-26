@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:58:18-08:00",
+  "updatedAt": "2026-12-26T06:55:24-08:00",
   "source": "Oregon Secretary of State ORESTAR and Oregon Elections Division",
   "races": [
     {
@@ -4877,7 +4877,7 @@
         }
       ],
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=19050",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 21702774.51,
       "expendituresYTD": 22539350.22,
       "balanceDeficit": 133355.92,
@@ -4976,7 +4976,7 @@
       "financeDetailsPending": false,
       "dataError": null,
       "contributionDelta10Days": 0.0,
-      "expenditureDelta10Days": 1356.17
+      "expenditureDelta10Days": 106.17
     },
     {
       "districtOrder": 101,
@@ -4986,7 +4986,7 @@
       "race": "House District 1",
       "filerID": 22022,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=22022",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 10115.1,
       "expendituresYTD": 10370.18,
       "balanceDeficit": 409.59,
@@ -5049,7 +5049,7 @@
       "race": "House District 1",
       "filerID": 22133,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=22133",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 103317.76,
       "expendituresYTD": 64829.05,
       "balanceDeficit": 64641.62,
@@ -5210,8 +5210,8 @@
       ],
       "financeDetailsPending": false,
       "dataError": null,
-      "contributionDelta10Days": 1000.0,
-      "expenditureDelta10Days": 1291.81
+      "contributionDelta10Days": 0.0,
+      "expenditureDelta10Days": 841.81
     },
     {
       "districtOrder": 103,
@@ -5225,190 +5225,10 @@
       "contributionsYTD": 50732.19,
       "expendituresYTD": 51242.56,
       "balanceDeficit": -41410.99,
-      "reportedContributions7Days": [
-        {
-          "id": "5973842",
-          "date": "2026-11-26",
-          "name": "Miscellaneous Cash Contributions $100 and under",
-          "category": "Cash Contribution",
-          "amount": 20.0,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973754",
-          "date": "2026-12-04",
-          "name": "Friends of Dustin Calvo (24910)",
-          "category": "Cash Contribution",
-          "amount": 500.0,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973751",
-          "date": "2026-11-26",
-          "name": "Erin Cook",
-          "category": "Cash Contribution",
-          "amount": 683.38,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        }
-      ],
-      "reportedExpenditures7Days": [
-        {
-          "id": "5973745",
-          "date": "2026-12-09",
-          "name": "C&E Systems",
-          "category": "Cash Expenditure",
-          "amount": 798.74,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973743",
-          "date": "2026-12-03",
-          "name": "Zoom Video Communications - ZoomUS",
-          "category": "Cash Expenditure",
-          "amount": 15.89,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973740",
-          "date": "2026-11-30",
-          "name": "Hubspot",
-          "category": "Cash Expenditure",
-          "amount": 10.0,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973736",
-          "date": "2026-11-26",
-          "name": "ActBlue Technical Services",
-          "category": "Cash Expenditure",
-          "amount": 27.79,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973732",
-          "date": "2026-11-23",
-          "name": "Oregon Secretary of State Elections Division",
-          "category": "Cash Expenditure",
-          "amount": 727.46,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        }
-      ],
-      "recentContributions": [
-        {
-          "id": "5973842",
-          "date": "2026-11-26",
-          "name": "Miscellaneous Cash Contributions $100 and under",
-          "category": "Cash Contribution",
-          "amount": 20.0,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973754",
-          "date": "2026-12-04",
-          "name": "Friends of Dustin Calvo (24910)",
-          "category": "Cash Contribution",
-          "amount": 500.0,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973751",
-          "date": "2026-11-26",
-          "name": "Erin Cook",
-          "category": "Cash Contribution",
-          "amount": 683.38,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        }
-      ],
-      "recentExpenditures": [
-        {
-          "id": "5973745",
-          "date": "2026-12-09",
-          "name": "C&E Systems",
-          "category": "Cash Expenditure",
-          "amount": 798.74,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973743",
-          "date": "2026-12-03",
-          "name": "Zoom Video Communications - ZoomUS",
-          "category": "Cash Expenditure",
-          "amount": 15.89,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973740",
-          "date": "2026-11-30",
-          "name": "Hubspot",
-          "category": "Cash Expenditure",
-          "amount": 10.0,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973736",
-          "date": "2026-11-26",
-          "name": "ActBlue Technical Services",
-          "category": "Cash Expenditure",
-          "amount": 27.79,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973732",
-          "date": "2026-11-23",
-          "name": "Oregon Secretary of State Elections Division",
-          "category": "Cash Expenditure",
-          "amount": 727.46,
-          "filerID": 24431,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        }
-      ],
+      "reportedContributions7Days": [],
+      "reportedExpenditures7Days": [],
+      "recentContributions": [],
+      "recentExpenditures": [],
       "topContributorsSince2026": [
         {
           "name": "Susan Fischer-Maki",
@@ -6042,7 +5862,7 @@
       "race": "House District 6",
       "filerID": 23001,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=23001",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 0.0,
       "expendituresYTD": 0.0,
       "balanceDeficit": 0.0,
@@ -6064,7 +5884,7 @@
       "race": "House District 6",
       "filerID": 18284,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=18284",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 90957.51,
       "expendituresYTD": 90626.71,
       "balanceDeficit": 74185.17,
@@ -6116,8 +5936,8 @@
       ],
       "financeDetailsPending": false,
       "dataError": null,
-      "contributionDelta10Days": 2000.0,
-      "expenditureDelta10Days": 17068.0
+      "contributionDelta10Days": 0.0,
+      "expenditureDelta10Days": 0.0
     },
     {
       "campaignURL": "https://kori-rodley.com/",
@@ -6128,7 +5948,7 @@
       "party": "Democratic / Working Families",
       "race": "House District 7",
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=19995",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 347263.8,
       "expendituresYTD": 354792.2,
       "balanceDeficit": -15022.39,
@@ -6726,7 +6546,7 @@
       "race": "House District 12",
       "filerID": 23118,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=23118",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 71725.0,
       "expendituresYTD": 64026.31,
       "balanceDeficit": 21347.64,
@@ -7078,7 +6898,7 @@
       "race": "House District 15",
       "filerID": 24710,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=24710",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 169784.41,
       "expendituresYTD": 167834.26,
       "balanceDeficit": 1950.15,
@@ -7218,7 +7038,7 @@
       "financeDetailsPending": false,
       "dataError": null,
       "contributionDelta10Days": 250.0,
-      "expenditureDelta10Days": 6000.0
+      "expenditureDelta10Days": 0.0
     },
     {
       "districtOrder": 116,
@@ -7596,7 +7416,7 @@
       ],
       "financeDetailsPending": false,
       "dataError": null,
-      "contributionDelta10Days": 105.0,
+      "contributionDelta10Days": 0.0,
       "expenditureDelta10Days": 0.0
     },
     {
@@ -8224,7 +8044,7 @@
       "race": "House District 24",
       "filerID": 21729,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=21729",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 855341.71,
       "expendituresYTD": 930212.6,
       "balanceDeficit": 49377.64,
@@ -8411,9 +8231,9 @@
           "category": "Cash Contribution",
           "amount": 2000.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5977719",
@@ -8422,9 +8242,9 @@
           "category": "Cash Contribution",
           "amount": 1000.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5977718",
@@ -8433,9 +8253,9 @@
           "category": "Cash Contribution",
           "amount": 2000.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5977717",
@@ -8444,9 +8264,9 @@
           "category": "Cash Contribution",
           "amount": 2000.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5977715",
@@ -8455,9 +8275,9 @@
           "category": "Cash Contribution",
           "amount": 2500.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5977714",
@@ -8466,9 +8286,9 @@
           "category": "Cash Contribution",
           "amount": 500.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5977713",
@@ -8477,9 +8297,9 @@
           "category": "Cash Contribution",
           "amount": 10000.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5977705",
@@ -8488,68 +8308,12 @@
           "category": "Cash Contribution",
           "amount": 15000.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
-        },
-        {
-          "id": "5974000",
-          "date": "2026-12-17",
-          "name": "Hampton Lumber",
-          "category": "Cash Contribution",
-          "amount": 1500.0,
-          "filerID": 19763,
-          "transactionType": "C",
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00"
-        },
-        {
-          "id": "5973999",
-          "date": "2026-12-15",
-          "name": "Springboard Group",
-          "category": "Cash Contribution",
-          "amount": 25000.0,
-          "filerID": 19763,
-          "transactionType": "C",
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00"
-        },
-        {
-          "id": "5973996",
-          "date": "2026-12-15",
-          "name": "Oregon Nurse Anesthetist PAC (3099)",
-          "category": "Cash Contribution",
-          "amount": 1500.0,
-          "filerID": 19763,
-          "transactionType": "C",
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00"
-        },
-        {
-          "id": "5973995",
-          "date": "2026-12-15",
-          "name": "Oregon Beverage PAC (126)",
-          "category": "Cash Contribution",
-          "amount": 5000.0,
-          "filerID": 19763,
-          "transactionType": "C",
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         }
       ],
-      "reportedExpenditures7Days": [
-        {
-          "id": "5973994",
-          "date": "2026-12-13",
-          "name": "Uber Technologies - San Francisco",
-          "category": "Cash Expenditure",
-          "amount": 46.84,
-          "filerID": 19763,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        }
-      ],
+      "reportedExpenditures7Days": [],
       "recentContributions": [
         {
           "id": "5977721",
@@ -8558,9 +8322,9 @@
           "category": "Cash Contribution",
           "amount": 2000.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5977719",
@@ -8569,9 +8333,9 @@
           "category": "Cash Contribution",
           "amount": 1000.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5977718",
@@ -8580,9 +8344,9 @@
           "category": "Cash Contribution",
           "amount": 2000.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5977717",
@@ -8591,9 +8355,9 @@
           "category": "Cash Contribution",
           "amount": 2000.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5977715",
@@ -8602,9 +8366,9 @@
           "category": "Cash Contribution",
           "amount": 2500.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5977714",
@@ -8613,9 +8377,9 @@
           "category": "Cash Contribution",
           "amount": 500.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5977713",
@@ -8624,9 +8388,9 @@
           "category": "Cash Contribution",
           "amount": 10000.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5977705",
@@ -8635,46 +8399,12 @@
           "category": "Cash Contribution",
           "amount": 15000.0,
           "filerID": 19763,
-          "transactionType": "C",
           "filedDate": "2026-12-23",
-          "filedAt": "2026-12-23T00:00:00"
-        },
-        {
-          "id": "5974000",
-          "date": "2026-12-17",
-          "name": "Hampton Lumber",
-          "category": "Cash Contribution",
-          "amount": 1500.0,
-          "filerID": 19763,
-          "transactionType": "C",
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00"
-        },
-        {
-          "id": "5973999",
-          "date": "2026-12-15",
-          "name": "Springboard Group",
-          "category": "Cash Contribution",
-          "amount": 25000.0,
-          "filerID": 19763,
-          "transactionType": "C",
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00"
+          "filedAt": "2026-12-23T00:00:00",
+          "transactionType": "C"
         }
       ],
-      "recentExpenditures": [
-        {
-          "id": "5973994",
-          "date": "2026-12-13",
-          "name": "Uber Technologies - San Francisco",
-          "category": "Cash Expenditure",
-          "amount": 46.84,
-          "filerID": 19763,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        }
-      ],
+      "recentExpenditures": [],
       "topContributorsSince2026": [
         {
           "name": "The PAC for America's Future",
@@ -10896,168 +10626,10 @@
       "contributionsYTD": 120132.84,
       "expendituresYTD": 99904.19,
       "balanceDeficit": 49414.15,
-      "reportedContributions7Days": [
-        {
-          "id": "5973921",
-          "date": "2026-12-14",
-          "name": "Portland General Electric Employee Candidate Assistance Fund (2480)",
-          "category": "Cash Contribution",
-          "amount": 1500.0,
-          "filerID": 22699,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        }
-      ],
-      "reportedExpenditures7Days": [
-        {
-          "id": "5973920",
-          "date": "2026-12-14",
-          "name": "Dylan Sheldon",
-          "category": "Cash Expenditure",
-          "amount": 2000.0,
-          "filerID": 22699,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973919",
-          "date": "2026-12-09",
-          "name": "C&E Systems",
-          "category": "Cash Expenditure",
-          "amount": 195.0,
-          "filerID": 22699,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973918",
-          "date": "2026-12-01",
-          "name": "RUN Website Builder",
-          "category": "Cash Expenditure",
-          "amount": 50.0,
-          "filerID": 22699,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973917",
-          "date": "2026-12-01",
-          "name": "Google Workspace",
-          "category": "Cash Expenditure",
-          "amount": 42.0,
-          "filerID": 22699,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973916",
-          "date": "2026-12-01",
-          "name": "Constant Contact",
-          "category": "Cash Expenditure",
-          "amount": 32.0,
-          "filerID": 22699,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973915",
-          "date": "2026-11-27",
-          "name": "Canva",
-          "category": "Cash Expenditure",
-          "amount": 14.99,
-          "filerID": 22699,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        }
-      ],
-      "recentContributions": [
-        {
-          "id": "5973921",
-          "date": "2026-12-14",
-          "name": "Portland General Electric Employee Candidate Assistance Fund (2480)",
-          "category": "Cash Contribution",
-          "amount": 1500.0,
-          "filerID": 22699,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        }
-      ],
-      "recentExpenditures": [
-        {
-          "id": "5973920",
-          "date": "2026-12-14",
-          "name": "Dylan Sheldon",
-          "category": "Cash Expenditure",
-          "amount": 2000.0,
-          "filerID": 22699,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973919",
-          "date": "2026-12-09",
-          "name": "C&E Systems",
-          "category": "Cash Expenditure",
-          "amount": 195.0,
-          "filerID": 22699,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973918",
-          "date": "2026-12-01",
-          "name": "RUN Website Builder",
-          "category": "Cash Expenditure",
-          "amount": 50.0,
-          "filerID": 22699,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973917",
-          "date": "2026-12-01",
-          "name": "Google Workspace",
-          "category": "Cash Expenditure",
-          "amount": 42.0,
-          "filerID": 22699,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973916",
-          "date": "2026-12-01",
-          "name": "Constant Contact",
-          "category": "Cash Expenditure",
-          "amount": 32.0,
-          "filerID": 22699,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973915",
-          "date": "2026-11-27",
-          "name": "Canva",
-          "category": "Cash Expenditure",
-          "amount": 14.99,
-          "filerID": 22699,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        }
-      ],
+      "reportedContributions7Days": [],
+      "reportedExpenditures7Days": [],
+      "recentContributions": [],
+      "recentExpenditures": [],
       "topContributorsSince2026": [
         {
           "name": "Oregon Trial Lawyers Association PAC (39)",
@@ -12249,7 +11821,7 @@
       "party": "Republican",
       "race": "House District 48",
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=22958",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 152683.91,
       "expendituresYTD": 188771.2,
       "balanceDeficit": 3317.61,
@@ -12312,7 +11884,7 @@
       "race": "House District 49",
       "filerID": 17995,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=17995",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 69155.4,
       "expendituresYTD": 74127.48,
       "balanceDeficit": 121.46,
@@ -12552,7 +12124,7 @@
       "race": "House District 50",
       "filerID": 19778,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=19778",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 175937.42,
       "expendituresYTD": 136787.85,
       "balanceDeficit": 55783.97,
@@ -12640,77 +12212,9 @@
       "expendituresYTD": 24358.63,
       "balanceDeficit": 879.62,
       "reportedContributions7Days": [],
-      "reportedExpenditures7Days": [
-        {
-          "id": "5973908",
-          "date": "2026-12-09",
-          "name": "C&E Systems",
-          "category": "Cash Expenditure",
-          "amount": 115.94,
-          "filerID": 24806,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973907",
-          "date": "2026-12-05",
-          "name": "Campaign Partner/Data Ecology LLC",
-          "category": "Personal Expenditure for Reimbursement",
-          "amount": 49.0,
-          "filerID": 24806,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973906",
-          "date": "2026-11-23",
-          "name": "Community Labor Administrative Services",
-          "category": "Cash Expenditure",
-          "amount": 80.0,
-          "filerID": 24806,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        }
-      ],
+      "reportedExpenditures7Days": [],
       "recentContributions": [],
-      "recentExpenditures": [
-        {
-          "id": "5973908",
-          "date": "2026-12-09",
-          "name": "C&E Systems",
-          "category": "Cash Expenditure",
-          "amount": 115.94,
-          "filerID": 24806,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973907",
-          "date": "2026-12-05",
-          "name": "Campaign Partner/Data Ecology LLC",
-          "category": "Personal Expenditure for Reimbursement",
-          "amount": 49.0,
-          "filerID": 24806,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973906",
-          "date": "2026-11-23",
-          "name": "Community Labor Administrative Services",
-          "category": "Cash Expenditure",
-          "amount": 80.0,
-          "filerID": 24806,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        }
-      ],
+      "recentExpenditures": [],
       "topContributorsSince2026": [
         {
           "name": "Oregon Nurses Political Action Committee (12986)",
@@ -12910,7 +12414,7 @@
         }
       ],
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=24791",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 1281356.15,
       "expendituresYTD": 1281356.15,
       "balanceDeficit": 0.0,
@@ -12978,33 +12482,9 @@
       "contributionsYTD": 318457.51,
       "expendituresYTD": 297705.23,
       "balanceDeficit": 29522.37,
-      "reportedContributions7Days": [
-        {
-          "id": "5974002",
-          "date": "2026-10-15",
-          "name": "Democratic Party of Oregon (353)",
-          "category": "In-Kind Contribution",
-          "amount": 2475.2,
-          "filerID": 20377,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        }
-      ],
+      "reportedContributions7Days": [],
       "reportedExpenditures7Days": [],
-      "recentContributions": [
-        {
-          "id": "5974002",
-          "date": "2026-10-15",
-          "name": "Democratic Party of Oregon (353)",
-          "category": "In-Kind Contribution",
-          "amount": 2475.2,
-          "filerID": 20377,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        }
-      ],
+      "recentContributions": [],
       "recentExpenditures": [],
       "topContributorsSince2026": [
         {
@@ -13062,7 +12542,7 @@
       "party": "Republican / Libertarian",
       "race": "House District 53",
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=21352",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 153458.51,
       "expendituresYTD": 172722.77,
       "balanceDeficit": 4273.67,
@@ -13129,256 +12609,10 @@
       "contributionsYTD": 118852.9,
       "expendituresYTD": 117545.03,
       "balanceDeficit": 37805.72,
-      "reportedContributions7Days": [
-        {
-          "id": "5973726",
-          "date": "2026-12-07",
-          "name": "AGC Committee for Action (4)",
-          "category": "Cash Contribution",
-          "amount": 1000.0,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973724",
-          "date": "2026-12-02",
-          "name": "Republic Services",
-          "category": "Cash Contribution",
-          "amount": 500.0,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973721",
-          "date": "2026-11-26",
-          "name": "Susanne Watkins",
-          "category": "Cash Contribution",
-          "amount": 50.0,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973719",
-          "date": "2026-11-19",
-          "name": "The Travelers Companies, Inc PAC",
-          "category": "Cash Contribution",
-          "amount": 500.0,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        }
-      ],
-      "reportedExpenditures7Days": [
-        {
-          "id": "5973844",
-          "date": "2026-12-04",
-          "name": "Miscellaneous Cash Expenditures $100 and under",
-          "category": "Cash Expenditure",
-          "amount": 96.46,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973841",
-          "date": "2026-11-26",
-          "name": "Miscellaneous Cash Expenditures $100 and under",
-          "category": "Cash Expenditure",
-          "amount": 1.98,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973715",
-          "date": "2026-12-09",
-          "name": "C&E Systems",
-          "category": "Cash Expenditure",
-          "amount": 195.0,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973713",
-          "date": "2026-12-07",
-          "name": "Salishan Coastal Lodge",
-          "category": "Cash Expenditure",
-          "amount": 290.7,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973711",
-          "date": "2026-12-03",
-          "name": "Constant Contact",
-          "category": "Cash Expenditure",
-          "amount": 100.0,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973709",
-          "date": "2026-12-02",
-          "name": "Google",
-          "category": "Cash Expenditure",
-          "amount": 27.61,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973707",
-          "date": "2026-12-01",
-          "name": "Google Workspace",
-          "category": "Cash Expenditure",
-          "amount": 100.8,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        }
-      ],
-      "recentContributions": [
-        {
-          "id": "5973726",
-          "date": "2026-12-07",
-          "name": "AGC Committee for Action (4)",
-          "category": "Cash Contribution",
-          "amount": 1000.0,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973724",
-          "date": "2026-12-02",
-          "name": "Republic Services",
-          "category": "Cash Contribution",
-          "amount": 500.0,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973721",
-          "date": "2026-11-26",
-          "name": "Susanne Watkins",
-          "category": "Cash Contribution",
-          "amount": 50.0,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973719",
-          "date": "2026-11-19",
-          "name": "The Travelers Companies, Inc PAC",
-          "category": "Cash Contribution",
-          "amount": 500.0,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        }
-      ],
-      "recentExpenditures": [
-        {
-          "id": "5973844",
-          "date": "2026-12-04",
-          "name": "Miscellaneous Cash Expenditures $100 and under",
-          "category": "Cash Expenditure",
-          "amount": 96.46,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973841",
-          "date": "2026-11-26",
-          "name": "Miscellaneous Cash Expenditures $100 and under",
-          "category": "Cash Expenditure",
-          "amount": 1.98,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973715",
-          "date": "2026-12-09",
-          "name": "C&E Systems",
-          "category": "Cash Expenditure",
-          "amount": 195.0,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973713",
-          "date": "2026-12-07",
-          "name": "Salishan Coastal Lodge",
-          "category": "Cash Expenditure",
-          "amount": 290.7,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973711",
-          "date": "2026-12-03",
-          "name": "Constant Contact",
-          "category": "Cash Expenditure",
-          "amount": 100.0,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973709",
-          "date": "2026-12-02",
-          "name": "Google",
-          "category": "Cash Expenditure",
-          "amount": 27.61,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973707",
-          "date": "2026-12-01",
-          "name": "Google Workspace",
-          "category": "Cash Expenditure",
-          "amount": 100.8,
-          "filerID": 18661,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        }
-      ],
+      "reportedContributions7Days": [],
+      "reportedExpenditures7Days": [],
+      "recentContributions": [],
+      "recentExpenditures": [],
       "topContributorsSince2026": [
         {
           "name": "Cow Creek of Umpqua Tribe of Indians",
@@ -13908,7 +13142,7 @@
       "race": "House District 58",
       "filerID": 24978,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=24978",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 0.0,
       "expendituresYTD": 0.0,
       "balanceDeficit": 0.0,
@@ -13930,7 +13164,7 @@
       "race": "House District 58",
       "filerID": 20272,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=20272",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 80285.0,
       "expendituresYTD": 128836.44,
       "balanceDeficit": 25265.8,
@@ -14013,7 +13247,7 @@
       "race": "House District 59",
       "filerID": 20022,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=20022",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 170534.55,
       "expendituresYTD": 147972.52,
       "balanceDeficit": 61710.45,
@@ -14376,39 +13610,6 @@
           "filedDate": "2026-12-21",
           "filedAt": "2026-12-21T00:00:00",
           "transactionType": "C"
-        },
-        {
-          "id": "5973912",
-          "date": "2026-12-18",
-          "name": "Miscellaneous Cash Contributions $100 and under",
-          "category": "Cash Contribution",
-          "amount": 15.0,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973904",
-          "date": "2026-11-24",
-          "name": "SDLF (1471)",
-          "category": "In-Kind Contribution",
-          "amount": 18208.66,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973903",
-          "date": "2026-12-09",
-          "name": "Oregon Trial Lawyers Association PAC (39)",
-          "category": "In-Kind Contribution",
-          "amount": 12000.0,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
         }
       ],
       "reportedExpenditures7Days": [
@@ -14432,83 +13633,6 @@
           "filerID": 22066,
           "filedDate": "2026-12-21",
           "filedAt": "2026-12-21T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973911",
-          "date": "2026-12-08",
-          "name": "Miscellaneous Cash Expenditures $100 and under",
-          "category": "Cash Expenditure",
-          "amount": 145.31,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973910",
-          "date": "2026-12-07",
-          "name": "Miscellaneous Cash Expenditures $100 and under",
-          "category": "Cash Expenditure",
-          "amount": 86.57,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973902",
-          "date": "2026-12-18",
-          "name": "ActBlue Technical Services",
-          "category": "Cash Expenditure",
-          "amount": 0.6,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973901",
-          "date": "2026-12-09",
-          "name": "C&E Systems",
-          "category": "Cash Expenditure",
-          "amount": 600.62,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973899",
-          "date": "2026-12-09",
-          "name": "Lauri Eisenhauer",
-          "category": "Cash Expenditure",
-          "amount": 110.0,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973898",
-          "date": "2026-12-09",
-          "name": "Walmart",
-          "category": "Personal Expenditure for Reimbursement",
-          "amount": 110.0,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973895",
-          "date": "2026-12-08",
-          "name": "Phil Newton",
-          "category": "Cash Expenditure",
-          "amount": 400.0,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
           "transactionType": "E"
         }
       ],
@@ -14534,39 +13658,6 @@
           "filedDate": "2026-12-21",
           "filedAt": "2026-12-21T00:00:00",
           "transactionType": "C"
-        },
-        {
-          "id": "5973912",
-          "date": "2026-12-18",
-          "name": "Miscellaneous Cash Contributions $100 and under",
-          "category": "Cash Contribution",
-          "amount": 15.0,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973904",
-          "date": "2026-11-24",
-          "name": "SDLF (1471)",
-          "category": "In-Kind Contribution",
-          "amount": 18208.66,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973903",
-          "date": "2026-12-09",
-          "name": "Oregon Trial Lawyers Association PAC (39)",
-          "category": "In-Kind Contribution",
-          "amount": 12000.0,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
         }
       ],
       "recentExpenditures": [
@@ -14590,83 +13681,6 @@
           "filerID": 22066,
           "filedDate": "2026-12-21",
           "filedAt": "2026-12-21T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973911",
-          "date": "2026-12-08",
-          "name": "Miscellaneous Cash Expenditures $100 and under",
-          "category": "Cash Expenditure",
-          "amount": 145.31,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973910",
-          "date": "2026-12-07",
-          "name": "Miscellaneous Cash Expenditures $100 and under",
-          "category": "Cash Expenditure",
-          "amount": 86.57,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973902",
-          "date": "2026-12-18",
-          "name": "ActBlue Technical Services",
-          "category": "Cash Expenditure",
-          "amount": 0.6,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973901",
-          "date": "2026-12-09",
-          "name": "C&E Systems",
-          "category": "Cash Expenditure",
-          "amount": 600.62,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973899",
-          "date": "2026-12-09",
-          "name": "Lauri Eisenhauer",
-          "category": "Cash Expenditure",
-          "amount": 110.0,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973898",
-          "date": "2026-12-09",
-          "name": "Walmart",
-          "category": "Personal Expenditure for Reimbursement",
-          "amount": 110.0,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973895",
-          "date": "2026-12-08",
-          "name": "Phil Newton",
-          "category": "Cash Expenditure",
-          "amount": 400.0,
-          "filerID": 22066,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
           "transactionType": "E"
         }
       ],
@@ -14785,7 +13799,7 @@
         }
       ],
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=24485",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 2267650.4,
       "expendituresYTD": 2309425.95,
       "balanceDeficit": 51774.76,
@@ -14894,7 +13908,7 @@
       "race": "Senate District 4",
       "filerID": 1686,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=1686",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 100095.72,
       "expendituresYTD": 117796.18,
       "balanceDeficit": 52848.61,
@@ -15348,7 +14362,7 @@
       "race": "Senate District 7",
       "filerID": 25002,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=25002",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 0.0,
       "expendituresYTD": 0.0,
       "balanceDeficit": 0.0,
@@ -15787,260 +14801,14 @@
         }
       ],
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=20287",
-      "financeSummaryUpdatedAt": "2026-12-24T10:47:38-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 1705745.35,
       "expendituresYTD": 1723269.49,
       "balanceDeficit": 11929.57,
-      "reportedContributions7Days": [
-        {
-          "id": "5973976",
-          "date": "2026-12-18",
-          "name": "AGC Committee for Action (4)",
-          "category": "Cash Contribution",
-          "amount": 2500.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973975",
-          "date": "2026-12-18",
-          "name": "Oregon Hospital Political Action Committee (161)",
-          "category": "Cash Contribution",
-          "amount": 2000.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973974",
-          "date": "2026-12-14",
-          "name": "AllCare Physicians PAC (17638)",
-          "category": "Cash Contribution",
-          "amount": 1000.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973973",
-          "date": "2026-12-10",
-          "name": "Lawrence Robbins",
-          "category": "Cash Contribution",
-          "amount": 100.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973972",
-          "date": "2026-11-24",
-          "name": "SDLF (1471)",
-          "category": "In-Kind Contribution",
-          "amount": 34407.6,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973971",
-          "date": "2026-12-01",
-          "name": "SDLF (1471)",
-          "category": "In-Kind Contribution",
-          "amount": 858.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        }
-      ],
-      "reportedExpenditures7Days": [
-        {
-          "id": "5973970",
-          "date": "2026-12-16",
-          "name": "Mailchimp",
-          "category": "Cash Expenditure",
-          "amount": 60.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973969",
-          "date": "2026-12-16",
-          "name": "Worldpay- C&E Merchant Services",
-          "category": "Cash Expenditure",
-          "amount": 3.5,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973968",
-          "date": "2026-12-15",
-          "name": "Squarespace",
-          "category": "Cash Expenditure",
-          "amount": 22.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973966",
-          "date": "2026-12-09",
-          "name": "C&E Systems",
-          "category": "Cash Expenditure",
-          "amount": 595.94,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973964",
-          "date": "2026-12-07",
-          "name": "Democratic Party of Oregon (353)",
-          "category": "Cash Expenditure",
-          "amount": 500.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        }
-      ],
-      "recentContributions": [
-        {
-          "id": "5973976",
-          "date": "2026-12-18",
-          "name": "AGC Committee for Action (4)",
-          "category": "Cash Contribution",
-          "amount": 2500.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973975",
-          "date": "2026-12-18",
-          "name": "Oregon Hospital Political Action Committee (161)",
-          "category": "Cash Contribution",
-          "amount": 2000.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973974",
-          "date": "2026-12-14",
-          "name": "AllCare Physicians PAC (17638)",
-          "category": "Cash Contribution",
-          "amount": 1000.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973973",
-          "date": "2026-12-10",
-          "name": "Lawrence Robbins",
-          "category": "Cash Contribution",
-          "amount": 100.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973972",
-          "date": "2026-11-24",
-          "name": "SDLF (1471)",
-          "category": "In-Kind Contribution",
-          "amount": 34407.6,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        },
-        {
-          "id": "5973971",
-          "date": "2026-12-01",
-          "name": "SDLF (1471)",
-          "category": "In-Kind Contribution",
-          "amount": 858.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "C"
-        }
-      ],
-      "recentExpenditures": [
-        {
-          "id": "5973970",
-          "date": "2026-12-16",
-          "name": "Mailchimp",
-          "category": "Cash Expenditure",
-          "amount": 60.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973969",
-          "date": "2026-12-16",
-          "name": "Worldpay- C&E Merchant Services",
-          "category": "Cash Expenditure",
-          "amount": 3.5,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973968",
-          "date": "2026-12-15",
-          "name": "Squarespace",
-          "category": "Cash Expenditure",
-          "amount": 22.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973966",
-          "date": "2026-12-09",
-          "name": "C&E Systems",
-          "category": "Cash Expenditure",
-          "amount": 595.94,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        },
-        {
-          "id": "5973964",
-          "date": "2026-12-07",
-          "name": "Democratic Party of Oregon (353)",
-          "category": "Cash Expenditure",
-          "amount": 500.0,
-          "filerID": 20287,
-          "filedDate": "2026-12-18",
-          "filedAt": "2026-12-18T00:00:00",
-          "transactionType": "E"
-        }
-      ],
+      "reportedContributions7Days": [],
+      "reportedExpenditures7Days": [],
+      "recentContributions": [],
+      "recentExpenditures": [],
       "topContributorsSince2026": [
         {
           "name": "SDLF (1471)",
@@ -16105,7 +14873,7 @@
         }
       ],
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=22032",
-      "financeSummaryUpdatedAt": "2026-12-24T03:32:18-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 2210100.56,
       "expendituresYTD": 2302614.69,
       "balanceDeficit": 1000.0,
@@ -16343,7 +15111,7 @@
       "race": "Senate District 13",
       "filerID": 23304,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=23304",
-      "financeSummaryUpdatedAt": "2026-12-24T03:32:18-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 28193.6,
       "expendituresYTD": 28964.11,
       "balanceDeficit": 0.0,
@@ -16923,9 +15691,9 @@
           "category": "Cash Contribution",
           "amount": 10000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976919",
@@ -16934,9 +15702,9 @@
           "category": "Cash Contribution",
           "amount": 10000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976918",
@@ -16945,9 +15713,9 @@
           "category": "Cash Contribution",
           "amount": 5000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976917",
@@ -16956,9 +15724,9 @@
           "category": "Cash Contribution",
           "amount": 5000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976916",
@@ -16967,9 +15735,9 @@
           "category": "Cash Contribution",
           "amount": 5000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976915",
@@ -16978,9 +15746,9 @@
           "category": "Cash Contribution",
           "amount": 3000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976914",
@@ -16989,9 +15757,9 @@
           "category": "Cash Contribution",
           "amount": 3000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976913",
@@ -17000,9 +15768,9 @@
           "category": "Cash Contribution",
           "amount": 2500.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976912",
@@ -17011,9 +15779,9 @@
           "category": "Cash Contribution",
           "amount": 2500.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976911",
@@ -17022,9 +15790,9 @@
           "category": "Cash Contribution",
           "amount": 2500.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976910",
@@ -17033,9 +15801,9 @@
           "category": "Cash Contribution",
           "amount": 2500.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976909",
@@ -17044,9 +15812,9 @@
           "category": "Cash Contribution",
           "amount": 2000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976908",
@@ -17055,9 +15823,9 @@
           "category": "Cash Contribution",
           "amount": 2000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976905",
@@ -17066,9 +15834,9 @@
           "category": "Cash Contribution",
           "amount": 2000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976904",
@@ -17077,9 +15845,9 @@
           "category": "Cash Contribution",
           "amount": 2000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976901",
@@ -17088,9 +15856,9 @@
           "category": "Cash Contribution",
           "amount": 2000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976899",
@@ -17099,9 +15867,9 @@
           "category": "Cash Contribution",
           "amount": 2000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976894",
@@ -17110,9 +15878,9 @@
           "category": "Cash Contribution",
           "amount": 1500.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976514",
@@ -17121,9 +15889,9 @@
           "category": "Cash Contribution",
           "amount": 1000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976510",
@@ -17132,9 +15900,9 @@
           "category": "Cash Contribution",
           "amount": 1000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976507",
@@ -17143,9 +15911,9 @@
           "category": "Cash Contribution",
           "amount": 1000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976506",
@@ -17154,9 +15922,9 @@
           "category": "Cash Contribution",
           "amount": 1000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976503",
@@ -17165,9 +15933,9 @@
           "category": "Cash Contribution",
           "amount": 1000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976501",
@@ -17176,9 +15944,9 @@
           "category": "Cash Contribution",
           "amount": 1000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976500",
@@ -17187,9 +15955,9 @@
           "category": "Cash Contribution",
           "amount": 500.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976498",
@@ -17198,9 +15966,9 @@
           "category": "Cash Contribution",
           "amount": 250.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         }
       ],
       "reportedExpenditures7Days": [],
@@ -17212,9 +15980,9 @@
           "category": "Cash Contribution",
           "amount": 10000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976919",
@@ -17223,9 +15991,9 @@
           "category": "Cash Contribution",
           "amount": 10000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976918",
@@ -17234,9 +16002,9 @@
           "category": "Cash Contribution",
           "amount": 5000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976917",
@@ -17245,9 +16013,9 @@
           "category": "Cash Contribution",
           "amount": 5000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976916",
@@ -17256,9 +16024,9 @@
           "category": "Cash Contribution",
           "amount": 5000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976915",
@@ -17267,9 +16035,9 @@
           "category": "Cash Contribution",
           "amount": 3000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976914",
@@ -17278,9 +16046,9 @@
           "category": "Cash Contribution",
           "amount": 3000.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976913",
@@ -17289,9 +16057,9 @@
           "category": "Cash Contribution",
           "amount": 2500.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976912",
@@ -17300,9 +16068,9 @@
           "category": "Cash Contribution",
           "amount": 2500.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         },
         {
           "id": "5976911",
@@ -17311,9 +16079,9 @@
           "category": "Cash Contribution",
           "amount": 2500.0,
           "filerID": 18396,
-          "transactionType": "C",
           "filedDate": "2026-12-22",
-          "filedAt": "2026-12-22T00:00:00"
+          "filedAt": "2026-12-22T00:00:00",
+          "transactionType": "C"
         }
       ],
       "recentExpenditures": [],
@@ -17372,7 +16140,7 @@
       "race": "Senate District 19",
       "filerID": 24594,
       "orestarURL": "https://secure.sos.state.or.us/orestar/publicAccountSummary.do?filerId=24594",
-      "financeSummaryUpdatedAt": "2026-12-24T03:32:18-08:00",
+      "financeSummaryUpdatedAt": "2026-12-26T06:55:24-08:00",
       "contributionsYTD": 31185.18,
       "expendituresYTD": 29703.38,
       "balanceDeficit": 5267.3,
